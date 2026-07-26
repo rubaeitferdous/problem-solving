@@ -1,3 +1,5 @@
+//loop through objects
+
 let monitor = {
     color: 'black',
     brand: 'LG',
